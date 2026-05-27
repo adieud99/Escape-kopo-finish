@@ -1,2 +1,2 @@
-# Escape-kopo-finish
+# Escape-kopo
 Escape kopo
